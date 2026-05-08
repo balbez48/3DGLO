@@ -1,0 +1,1 @@
+(()=>{"use strict";console.log("HELLO!!!!!!!!!!"),console.log(1123)})();

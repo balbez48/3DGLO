@@ -1,5 +1,5 @@
-import module1 from './modules/one';
+import timer from './modules/timer';
 import module2 from './modules/two';
 
-module1();
+timer('15 may 2026');
 module2();

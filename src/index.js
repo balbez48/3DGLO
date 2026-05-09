@@ -1,5 +1,9 @@
 import timer from './modules/timer';
-import module2 from './modules/two';
+import menu from './modules/menu';
+import modal from './modules/modal';
+import scroll from './modules/scroll';
 
 timer('15 may 2026');
-module2();
+menu();
+modal();
+scroll();

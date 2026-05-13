@@ -3,6 +3,7 @@ const menu = () => {
     const menu = document.querySelector('menu');
     const closeBtn = menu.querySelector('.close-btn');
     const menuItems = menu.querySelectorAll('ul>li>a');
+    const body = document.querySelector('body')
     const screenWidth = window.screen.width;
 
     const handleMenu = () => {
@@ -17,14 +18,14 @@ const menu = () => {
         }
     }
 
-    menuBtn.addEventListener('click', handleMenu)
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('.close-btn') || e.target.closest('a')) {
+            handleMenu();
+        }
 
-    closeBtn.addEventListener('click', handleMenu)
-
-    menuItems.forEach((elem) => {
-        elem.addEventListener('click', handleMenu)
     })
 
+    menuBtn.addEventListener('click', handleMenu)
 
 }
 

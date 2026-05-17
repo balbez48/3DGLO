@@ -28,10 +28,10 @@ const validate = () => {
     fieldPhone.forEach((elem, index) => {
         elem.addEventListener('input', () => {
             const value = elem.value;
-            if (/^[0-9()\-]+$/.test(value)) {
-                console.log(`Поле для проверки номера ${index}: `, /^[0-9()\-]+$/.test(value))
+            if (/^[0-9()\-+]+$/.test(value)) {
+                console.log(`Поле для проверки номера ${index}: `, /^[0-9()\-+]+$/.test(value))
             } else {
-                console.log(`Поле для проверки номера ${index}: `, /^[0-9()\-]+$/.test(value))
+                console.log(`Поле для проверки номера ${index}: `, /^[0-9()\-+]+$/.test(value))
             }
         })
     })
